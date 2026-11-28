@@ -1,143 +1,118 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>ThreePinFork — San Francisco Editorial + Portrait Photographer</title>
-  <link rel="stylesheet" href="styles.css">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0a0a0a">
+  <title>ThreePinFork</title>
+  <link rel="stylesheet" href="portfolio.css?v=1">
+  <script src="portfolio.js?v=1" defer></script>
 </head>
-<body class="home-page">
-  <!-- Nav -->
-  <nav class="minimal-nav">
-    <div class="nav-wrapper">
-      <a href="index.html" class="logo">ThreePinFork</a>
-      <ul class="nav-menu">
-        <li><a href="index.html" class="active">Overview</a></li>
-        <li><a href="portraits.html">Portraits</a></li>
-        <li><a href="dance.html">Dance</a></li>
-        <li><a href="engagement.html">Engagement</a></li>
-        <li><a href="fashion.html">Fashion</a></li>
-        <li><a href="models.html">Models</a></li>
+<body class="home">
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="header">
+    <a class="wordmark" href="index.html" aria-current="page">ThreePinFork</a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-navigation">Menu</button>
+    <nav class="site-nav" id="site-navigation" aria-label="Main navigation" data-open="false">
+      <ul class="nav-list">
+        <li><a href="editorial.html">Editorial</a></li>
+        <li><a href="digitals.html">Digitals</a></li>
+        <li><a href="models.html">Models</a><button class="sub-toggle" type="button" aria-label="Models dropdown" aria-expanded="false" aria-controls="models-menu"></button><ul class="sub-list" id="models-menu" hidden><li><a href="model-miri.html">Miri</a></li><li><a href="model-emma.html">Emma</a></li><li><a href="model-donna.html">Donna</a></li><li><a href="model-isabella.html">Isabella</a></li><li><a href="model-olivia.html">Olivia</a></li><li><a href="model-belen.html">Belen</a></li><li><a href="model-mayu.html">Mayu</a></li><li><a href="model-taha.html">Taha</a></li><li><a href="model-delilah.html">Delilah</a></li><li><a href="model-micol.html">Micol</a></li><li><a href="model-anna-italiano.html">Anna Italiano</a></li><li><a href="model-kate.html">Kate</a></li><li><a href="model-martina.html">Martina</a></li><li><a href="model-sherly.html">Sherly</a></li></ul></li>
+        <li><a href="engagements.html">Engagements</a></li>
+        <li><a href="events.html">Events</a><button class="sub-toggle" type="button" aria-label="Events dropdown" aria-expanded="false" aria-controls="events-menu"></button><ul class="sub-list" id="events-menu" hidden><li><a href="events.html#joey-aapi">J. Ehren · AAPI</a></li><li><a href="events.html#joey-hhm">J. Ehren · HHM</a></li><li><a href="events.html#joey-show">J. Ehren Show</a></li><li><a href="events.html#velvet-noir">Velvet Noir FXP</a></li><li><a href="events.html#fogo">Fogo at Carnaval 2026</a></li><li><a href="events.html#carnaval-2025">Carnaval 2025</a></li><li><a href="events.html#chavalos">Chavalos</a></li><li><a href="events.html#lowrider-parade">Lowrider Parade</a></li></ul></li>
         <li><a href="about.html">About</a></li>
-        <li><a href="contact.html">Contact</a></li>
       </ul>
-      <a href="https://instagram.com/threepinfork" target="_blank" rel="noopener noreferrer" class="nav-instagram" aria-label="Instagram">
-        <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor">
-          <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/>
-        </svg>
-      </a>
-      <div class="menu-toggle"><span></span><span></span><span></span></div>
-    </div>
-  </nav>
-
-  <main class="flythe-home">
-
-    <!-- Hero -->
-    <div class="hero-frame">
-      <img src="images/fashion/Olivia/Olivia~Main.jpg" alt="ThreePinFork editorial">
-      <div class="hero-badge"><span class="dot"></span><span>Now Showing</span></div>
-      <div class="hero-cap">
-        <span>FW26  /  Editorial  /  San Francisco</span>
-        <span>Frame 01 — 06</span>
-      </div>
-    </div>
-
-    <!-- Statement -->
-    <section class="flythe-intro">
-      <div class="stmt-row">
-        <span>— Statement</span>
-        <span>01 / 08</span>
-      </div>
-      <p class="flythe-name">ThreePinFork</p>
-      <h1>San Francisco-based editorial and portrait practice. Sharp, character-driven work across fashion, dance, and model books.</h1>
-      <a href="#recent-work">Recent Work  →</a>
+    </nav>
+    <a class="contact-link" href="contact.html">Contact</a>
+  </header>
+  <main id="main" tabindex="-1">
+    <h1 class="visually-hidden">ThreePinFork</h1>
+    <section class="photo-grid" aria-label="Landing Page photographs">
+      <article class="tile"><figure class="tile-cover"><img src="portfolio-assets/d1bafa62250fb0df2cdaeab2.jpg" alt="Emma · Digitals · Set 2" fetchpriority="high" decoding="async"></figure></article>
+      <article class="tile"><figure class="tile-cover"><img src="portfolio-assets/485bbf737a6bcdf6fea9e1c3.jpg" alt="Velvet Noir FXP" fetchpriority="high" decoding="async"></figure></article>
+      <article class="tile"><figure class="tile-cover"><img src="portfolio-assets/25c5d1b57e18cf85e8cc3edd.jpg" alt="Donna · Nopa" fetchpriority="high" decoding="async"></figure></article>
+      <article class="tile"><figure class="tile-cover"><img src="portfolio-assets/bf923fb85b218d9cfd62167d.jpg" alt="Emma · Digitals · Set 1" loading="lazy" decoding="async"></figure></article>
+      <article class="tile"><figure class="tile-cover"><img src="portfolio-assets/3bf22e6cfcba321da63033ff.jpg" alt="Velvet Noir FXP" loading="lazy" decoding="async"></figure></article>
+      <article class="tile"><figure class="tile-cover"><img src="portfolio-assets/59276fd6dbed482b1b582b95.jpg" alt="Isabella · Jewelry" loading="lazy" decoding="async"></figure></article>
+      <article class="tile"><figure class="tile-cover"><img src="portfolio-assets/84e4305838152c4e294ac32d.jpg" alt="Velvet Noir FXP" loading="lazy" decoding="async"></figure></article>
+      <article class="tile"><figure class="tile-cover"><img src="portfolio-assets/fe617047831ebf0fab5c12b1.jpg" alt="Micol · Sunset" loading="lazy" decoding="async"></figure></article>
+      <article class="tile"><figure class="tile-cover"><img src="portfolio-assets/69439d0413088da3c5e73926.jpg" alt="Micol · Sunset" loading="lazy" decoding="async"></figure></article>
+      <article class="tile"><figure class="tile-cover"><img src="portfolio-assets/b49e6c3b1ac78af086e2da9e.jpg" alt="Micol · Sunset" loading="lazy" decoding="async"></figure></article>
+      <article class="tile"><figure class="tile-cover"><img src="portfolio-assets/7cc30f175cb1d8cca197e174.jpg" alt="J. Ehren · HHM" loading="lazy" decoding="async"></figure></article>
+      <article class="tile"><figure class="tile-cover"><img src="portfolio-assets/a3753f0638ff0a18b0911517.jpg" alt="Isabella · Vogue edit" loading="lazy" decoding="async"></figure></article>
+      <article class="tile"><figure class="tile-cover"><img src="portfolio-assets/b510d2ea889a0803f8d065a7.jpg" alt="J. Ehren · HHM" loading="lazy" decoding="async"></figure></article>
+      <article class="tile"><figure class="tile-cover"><img src="portfolio-assets/55c11300e29718a833cc328d.jpg" alt="J. Ehren · HHM" loading="lazy" decoding="async"></figure></article>
+      <article class="tile"><figure class="tile-cover"><img src="portfolio-assets/5b6097a3275fcdc74e80b8ab.jpg" alt="J. Ehren · HHM" loading="lazy" decoding="async"></figure></article>
+      <article class="tile"><figure class="tile-cover"><img src="portfolio-assets/638705b8ead880ed304507d0.jpg" alt="J. Ehren · HHM" loading="lazy" decoding="async"></figure></article>
+      <article class="tile"><figure class="tile-cover"><img src="portfolio-assets/50f6897645f636478edaba12.jpg" alt="J. Ehren · HHM" loading="lazy" decoding="async"></figure></article>
+      <article class="tile"><figure class="tile-cover"><img src="portfolio-assets/3aad828d0e14c684398e4eb5.jpg" alt="Isabella · Vogue edit" loading="lazy" decoding="async"></figure></article>
+      <article class="tile"><figure class="tile-cover"><img src="portfolio-assets/2f789e2b76548beff2ee1094.jpg" alt="J. Ehren · HHM" loading="lazy" decoding="async"></figure></article>
+      <article class="tile"><figure class="tile-cover"><img src="portfolio-assets/dc1cdabbab2a21422f089b86.jpg" alt="J. Ehren · HHM" loading="lazy" decoding="async"></figure></article>
+      <article class="tile"><figure class="tile-cover"><img src="portfolio-assets/eda7047bd485da990a05c65d.jpg" alt="J. Ehren · HHM" loading="lazy" decoding="async"></figure></article>
+      <article class="tile"><figure class="tile-cover"><img src="portfolio-assets/4694e65d5d978ce932c2ddbb.jpg" alt="J. Ehren · HHM" loading="lazy" decoding="async"></figure></article>
+      <article class="tile"><figure class="tile-cover"><img src="portfolio-assets/bc2576ff8c25284033469f77.jpg" alt="J. Ehren · HHM" loading="lazy" decoding="async"></figure></article>
+      <article class="tile"><figure class="tile-cover"><img src="portfolio-assets/7bc69412e1919feb9fd947cb.jpg" alt="Isabella · Portraits" loading="lazy" decoding="async"></figure></article>
+      <article class="tile"><figure class="tile-cover"><img src="portfolio-assets/c7b2d63d99975a4da8c5f969.jpg" alt="J. Ehren · HHM" loading="lazy" decoding="async"></figure></article>
+      <article class="tile"><figure class="tile-cover"><img src="portfolio-assets/c467c714b4b186a9d72b2440.jpg" alt="J. Ehren · HHM" loading="lazy" decoding="async"></figure></article>
+      <article class="tile"><figure class="tile-cover"><img src="portfolio-assets/ea08a283799b6147d9f54112.jpg" alt="J. Ehren · HHM" loading="lazy" decoding="async"></figure></article>
+      <article class="tile"><figure class="tile-cover"><img src="portfolio-assets/9e1a08e09d0db183c1ddea52.jpg" alt="J. Ehren · HHM" loading="lazy" decoding="async"></figure></article>
+      <article class="tile"><figure class="tile-cover"><img src="portfolio-assets/0c6f337c58106fec33a944db.jpg" alt="J. Ehren · HHM" loading="lazy" decoding="async"></figure></article>
+      <article class="tile"><figure class="tile-cover"><img src="portfolio-assets/55948e56e2943f8b08e17d96.jpg" alt="Isabella · Vogue edit" loading="lazy" decoding="async"></figure></article>
+      <article class="tile"><figure class="tile-cover"><img src="portfolio-assets/ff4087961f536c2bdf8e2b66.jpg" alt="J. Ehren · HHM" loading="lazy" decoding="async"></figure></article>
+      <article class="tile"><figure class="tile-cover"><img src="portfolio-assets/2762dfad44b2c0b54dbb4dd4.jpg" alt="J. Ehren · HHM" loading="lazy" decoding="async"></figure></article>
+      <article class="tile"><figure class="tile-cover"><img src="portfolio-assets/fe5f09c3f29d6fc246e78986.jpg" alt="J. Ehren · HHM" loading="lazy" decoding="async"></figure></article>
+      <article class="tile"><figure class="tile-cover"><img src="portfolio-assets/fed034c84d21a2f799893ee7.jpg" alt="J. Ehren · HHM" loading="lazy" decoding="async"></figure></article>
+      <article class="tile"><figure class="tile-cover"><img src="portfolio-assets/adba5a827a76b40da3977e9f.jpg" alt="J. Ehren · HHM" loading="lazy" decoding="async"></figure></article>
+      <article class="tile"><figure class="tile-cover"><img src="portfolio-assets/e00e0d2508fb712acd41284b.jpg" alt="J. Ehren · HHM" loading="lazy" decoding="async"></figure></article>
+      <article class="tile"><figure class="tile-cover"><img src="portfolio-assets/e34741e12cfa900a6025281e.jpg" alt="J. Ehren · HHM" loading="lazy" decoding="async"></figure></article>
+      <article class="tile"><figure class="tile-cover"><img src="portfolio-assets/8b90e64ca68240193f3879e9.jpg" alt="J. Ehren · HHM" loading="lazy" decoding="async"></figure></article>
+      <article class="tile"><figure class="tile-cover"><img src="portfolio-assets/507943b440f45dfed4e580bb.jpg" alt="J. Ehren · HHM" loading="lazy" decoding="async"></figure></article>
+      <article class="tile"><figure class="tile-cover"><img src="portfolio-assets/8b382a0a1ef90a23d9fdf48d.jpg" alt="J. Ehren · HHM" loading="lazy" decoding="async"></figure></article>
+      <article class="tile"><figure class="tile-cover"><img src="portfolio-assets/4e3e49005c54ca775462e9c9.jpg" alt="J. Ehren · HHM" loading="lazy" decoding="async"></figure></article>
+      <article class="tile"><figure class="tile-cover"><img src="portfolio-assets/0faaf96d2a2900329127954c.jpg" alt="J. Ehren · HHM" loading="lazy" decoding="async"></figure></article>
+      <article class="tile"><figure class="tile-cover"><img src="portfolio-assets/d53315fcde03b6fda027c5ca.jpg" alt="J. Ehren · HHM" loading="lazy" decoding="async"></figure></article>
+      <article class="tile"><figure class="tile-cover"><img src="portfolio-assets/15de81e22a1718f29fb4cb22.jpg" alt="J. Ehren · HHM" loading="lazy" decoding="async"></figure></article>
+      <article class="tile"><figure class="tile-cover"><img src="portfolio-assets/58fab7e4625afac222703298.jpg" alt="J. Ehren · HHM" loading="lazy" decoding="async"></figure></article>
+      <article class="tile"><figure class="tile-cover"><img src="portfolio-assets/8633b7c2f6b2bf3d7a838f73.jpg" alt="J. Ehren · HHM" loading="lazy" decoding="async"></figure></article>
+      <article class="tile"><figure class="tile-cover"><img src="portfolio-assets/974e5f436cca9a72f9cc905b.jpg" alt="J. Ehren · HHM" loading="lazy" decoding="async"></figure></article>
+      <article class="tile"><figure class="tile-cover"><img src="portfolio-assets/77ebcb9f8afe3aaf4486bcb7.jpg" alt="J. Ehren · HHM" loading="lazy" decoding="async"></figure></article>
+      <article class="tile"><figure class="tile-cover"><img src="portfolio-assets/b5c9b7ad75ce933fab5452ee.jpg" alt="J. Ehren · HHM" loading="lazy" decoding="async"></figure></article>
+      <article class="tile"><figure class="tile-cover"><img src="portfolio-assets/9e2915b08848e6c79af14920.jpg" alt="J. Ehren · HHM" loading="lazy" decoding="async"></figure></article>
+      <article class="tile"><figure class="tile-cover"><img src="portfolio-assets/70d5da9feccaf9661dcff9e0.jpg" alt="J. Ehren · HHM" loading="lazy" decoding="async"></figure></article>
+      <article class="tile"><figure class="tile-cover"><img src="portfolio-assets/604711211e6faa4b87ee160b.jpg" alt="Martina · Portraits" loading="lazy" decoding="async"></figure></article>
+      <article class="tile"><figure class="tile-cover"><img src="portfolio-assets/72e01bb0020b7842a479a034.jpg" alt="J. Ehren · AAPI" loading="lazy" decoding="async"></figure></article>
+      <article class="tile"><figure class="tile-cover"><img src="portfolio-assets/be19df2054e97b06fe614eaf.jpg" alt="Fogo at Carnaval 2026" loading="lazy" decoding="async"></figure></article>
+      <article class="tile"><figure class="tile-cover"><img src="portfolio-assets/52b71a7d022ff75c62f11e37.jpg" alt="J. Ehren · AAPI" loading="lazy" decoding="async"></figure></article>
+      <article class="tile"><figure class="tile-cover"><img src="portfolio-assets/a01ef0ff8c61fb8eaa34e83a.jpg" alt="J. Ehren · AAPI" loading="lazy" decoding="async"></figure></article>
+      <article class="tile"><figure class="tile-cover"><img src="portfolio-assets/829b2af65c07304c9ce65c3f.jpg" alt="J. Ehren · AAPI" loading="lazy" decoding="async"></figure></article>
+      <article class="tile"><figure class="tile-cover"><img src="portfolio-assets/cabe9d380acc728fae7f1cc0.jpg" alt="J. Ehren · AAPI" loading="lazy" decoding="async"></figure></article>
+      <article class="tile"><figure class="tile-cover"><img src="portfolio-assets/ad340da51af839fb34057f69.jpg" alt="Carnaval 2025" loading="lazy" decoding="async"></figure></article>
+      <article class="tile"><figure class="tile-cover"><img src="portfolio-assets/25e7fff6f1fd3df5aa1ec9ff.jpg" alt="Aina~ Main" loading="lazy" decoding="async"></figure></article>
+      <article class="tile"><figure class="tile-cover"><img src="portfolio-assets/b33cc301364c728dd9e0a830.jpg" alt="Angelina Main" loading="lazy" decoding="async"></figure></article>
+      <article class="tile"><figure class="tile-cover"><img src="portfolio-assets/2177817a84cd7bbb7a209b85.jpg" alt="Anna" loading="lazy" decoding="async"></figure></article>
+      <article class="tile"><figure class="tile-cover"><img src="portfolio-assets/c7ca718bfb5116ccb33e6a9a.jpg" alt="Anna Main" loading="lazy" decoding="async"></figure></article>
+      <article class="tile"><figure class="tile-cover"><img src="portfolio-assets/b38b7bba415dd86a668cf8d5.jpg" alt="Anna Italiano · Portraits" loading="lazy" decoding="async"></figure></article>
+      <article class="tile"><figure class="tile-cover"><img src="portfolio-assets/67109ebe07dffebd24169574.jpg" alt="Belen · Portraits" loading="lazy" decoding="async"></figure></article>
+      <article class="tile"><figure class="tile-cover"><img src="portfolio-assets/9d37e21fcf3783f56384e62c.jpg" alt="Chavalos" loading="lazy" decoding="async"></figure></article>
+      <article class="tile"><figure class="tile-cover"><img src="portfolio-assets/8b2ae0f005fa0474d8a49005.jpg" alt="Kate · Portraits" loading="lazy" decoding="async"></figure></article>
+      <article class="tile"><figure class="tile-cover"><img src="portfolio-assets/9bf630f54cff9cea0942913e.jpg" alt="Kate · Portraits" loading="lazy" decoding="async"></figure></article>
+      <article class="tile"><figure class="tile-cover"><img src="portfolio-assets/99d106e003e4bfe22ac75bed.jpg" alt="Donna · Portraits" loading="lazy" decoding="async"></figure></article>
+      <article class="tile"><figure class="tile-cover"><img src="portfolio-assets/f66ae2fddb16bbf749b9e437.jpg" alt="Micol · Portraits" loading="lazy" decoding="async"></figure></article>
+      <article class="tile"><figure class="tile-cover"><img src="portfolio-assets/548dd47b7ff13599a649dbaa.jpg" alt="Olivia · Portraits" loading="lazy" decoding="async"></figure></article>
+      <article class="tile"><figure class="tile-cover"><img src="portfolio-assets/9665d8c95694afb0cdf7f52d.jpg" alt="Olivia · Abstract" loading="lazy" decoding="async"></figure></article>
+      <article class="tile"><figure class="tile-cover"><img src="portfolio-assets/02c8d5b81d27a3ec0cf61237.jpg" alt="Anna" loading="lazy" decoding="async"></figure></article>
+      <article class="tile"><figure class="tile-cover"><img src="portfolio-assets/e9660acb23ac7e9fa937bf8f.jpg" alt="Olivia" loading="lazy" decoding="async"></figure></article>
+      <article class="tile"><figure class="tile-cover"><img src="portfolio-assets/c8915d863ff6424b1e062070.jpg" alt="Anna" loading="lazy" decoding="async"></figure></article>
+      <article class="tile"><figure class="tile-cover"><img src="portfolio-assets/1b2281c90ddd29bc9e478e41.jpg" alt="Anna" loading="lazy" decoding="async"></figure></article>
+      <article class="tile"><figure class="tile-cover"><img src="portfolio-assets/2b49c8b386aca0500a01e6b2.jpg" alt="Anna" loading="lazy" decoding="async"></figure></article>
+      <article class="tile"><figure class="tile-cover"><img src="portfolio-assets/68e9ec2589578bd368891ec2.jpg" alt="Anna" loading="lazy" decoding="async"></figure></article>
+      <article class="tile"><figure class="tile-cover"><img src="portfolio-assets/3abe2fc6b121de45a4c362c1.jpg" alt="Anna" loading="lazy" decoding="async"></figure></article>
+      <article class="tile"><figure class="tile-cover"><img src="portfolio-assets/393fb4080dac7874f6ba6b3f.jpg" alt="Anna" loading="lazy" decoding="async"></figure></article>
     </section>
-
-    <!-- Recent Work / Index -->
-    <section class="recent-work" id="recent-work">
-      <a href="fashion.html" class="work-entry">
-        <img src="images/fashion/Olivia/Olivia~Main.jpg" alt="Fashion editorial by ThreePinFork">
-        <h2 data-num="02 / 01">Editorial</h2>
-        <p>Published-style work + commissions for brands, artists, and creative teams.</p>
-        <span>View Series</span>
-      </a>
-      <a href="portraits.html" class="work-entry">
-        <img src="images/portraits/Kate/Kate_Main.jpg" alt="Portrait photography by ThreePinFork">
-        <h2 data-num="02 / 02">Portraits</h2>
-        <p>Commissioned sessions for individuals, performers, families, and creatives.</p>
-        <span>View Series</span>
-      </a>
-      <a href="models.html" class="work-entry">
-        <img src="images/models/Isabella/Isabella_ Main.jpg" alt="Model portfolio by ThreePinFork">
-        <h2 data-num="02 / 03">Model Books</h2>
-        <p>Digitals, editorial tests, beauty, apparel, and agency-ready portfolio sets.</p>
-        <span>View Books</span>
-      </a>
-      <a href="dance.html" class="work-entry">
-        <img src="images/dance/Chavalos/chavalos_main.jpg" alt="Dance photography by ThreePinFork">
-        <h2 data-num="02 / 04">Movement</h2>
-        <p>Dance and performance studies built around line, timing, and character.</p>
-        <span>View Series</span>
-      </a>
-      <a href="engagement.html" class="work-entry">
-        <img src="images/engagement/Andrea%20%26%20Jordan/Main.jpg" alt="Engagement photography by ThreePinFork">
-        <h2 data-num="02 / 05">Engagements</h2>
-        <p>Intimate portraits for couples with a relaxed, editorial point of view.</p>
-        <span>View Series</span>
-      </a>
-      <a href="about.html" class="work-entry">
-        <img src="images/about/abdullah-contact.jpg" alt="Abdullah, photographer behind ThreePinFork">
-        <h2 data-num="02 / 06">About</h2>
-        <p>Who I am, how I work, and where to reach me for a sitting.</p>
-        <span>Read More</span>
-      </a>
-    </section>
-
-    <!-- Contact teaser -->
-    <section class="flythe-contact" id="contact-about">
-      <div class="contact-copy">
-        <h2>Contact + About</h2>
-        <h3>Every portrait begins with a conversation; let’s talk.</h3>
-      </div>
-      <img src="images/portraits/Micol/Micol_main.jpg" alt="Black and white editorial portrait by ThreePinFork">
-      <form class="flythe-form" action="contact.html">
-        <label><span>Subject</span><input type="text" name="subject"></label>
-        <label><span>Name</span><input type="text" name="name"></label>
-        <label><span>Email</span><input type="email" name="email"></label>
-        <label><span>Message</span><textarea name="message"></textarea></label>
-        <button type="submit">Send Message</button>
-      </form>
-    </section>
-
   </main>
-
-  <!-- Big Wordmark -->
-  <section class="big-wordmark"><span>THREEPINFORK</span></section>
-
-  <!-- Footer -->
   <footer class="footer">
-    <p>© 2026 ThreePinFork — San Francisco</p>
-    <div class="footer-links">
-      <a href="https://instagram.com/threepinfork" target="_blank" rel="noopener">Instagram</a>
-      <a href="about.html">About</a>
-      <a href="contact.html">Contact</a>
-    </div>
-    <a href="#top">Back to Top  ↑</a>
+    <span>© ThreePinFork</span>
+    <a href="https://www.instagram.com/threepinfork/">Instagram</a>
   </footer>
-
-  <!-- Hidden image data for slideshow -->
-  <div id="overview-images" style="display: none;">
-    <img data-src="images/overview/1.jpg"><img data-src="images/overview/2.jpg"><img data-src="images/overview/3.jpg"><img data-src="images/overview/4.jpg"><img data-src="images/overview/5.jpg"><img data-src="images/overview/6.jpg"><img data-src="images/overview/7.jpg"><img data-src="images/overview/8.jpg"><img data-src="images/overview/9.jpg"><img data-src="images/overview/10.jpg"><img data-src="images/overview/11.jpg"><img data-src="images/overview/12.jpg"><img data-src="images/overview/13.jpg"><img data-src="images/overview/14.jpg"><img data-src="images/overview/15.jpg"><img data-src="images/overview/16.jpg"><img data-src="images/overview/17.jpg"><img data-src="images/overview/18.jpg"><img data-src="images/overview/19.jpg"><img data-src="images/overview/20.jpg"><img data-src="images/overview/21.jpg">
-  </div>
-
-  <!-- Modal -->
-  <div class="modal" id="imageModal">
-    <span class="modal-close">&times;</span>
-    <img class="modal-content" id="modalImage" src="" alt="">
-    <div class="modal-nav"><button class="modal-prev">‹</button><button class="modal-next">›</button></div>
-    <div class="modal-thumbnails" id="modalThumbnails"></div>
-  </div>
-
-  <script src="script.js"></script>
 </body>
 </html>

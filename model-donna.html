@@ -1,106 +1,128 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0a0a0a">
   <title>Donna — ThreePinFork</title>
-  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="portfolio.css?v=1">
+  <script src="portfolio.js?v=1" defer></script>
 </head>
-<body>
-  <nav class="minimal-nav">
-    <div class="nav-wrapper">
-      <a href="index.html" class="logo">ThreePinFork</a>
-      <ul class="nav-menu">
-        <li><a href="index.html">Overview</a></li>
-        <li><a href="portraits.html">Portraits</a></li>
-        <li><a href="dance.html">Dance</a></li>
-        <li><a href="engagement.html">Engagement</a></li>
-        <li><a href="fashion.html">Fashion</a></li>
-        <li><a href="models.html" class="active">Models</a></li>
+<body class="models">
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="header">
+    <a class="wordmark" href="index.html">ThreePinFork</a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-navigation">Menu</button>
+    <nav class="site-nav" id="site-navigation" aria-label="Main navigation" data-open="false">
+      <ul class="nav-list">
+        <li><a href="editorial.html">Editorial</a></li>
+        <li><a href="digitals.html">Digitals</a></li>
+        <li><a href="models.html" aria-current="page">Models</a><button class="sub-toggle" type="button" aria-label="Models dropdown" aria-expanded="false" aria-controls="models-menu"></button><ul class="sub-list" id="models-menu" hidden><li><a href="model-miri.html">Miri</a></li><li><a href="model-emma.html">Emma</a></li><li><a href="model-donna.html">Donna</a></li><li><a href="model-isabella.html">Isabella</a></li><li><a href="model-olivia.html">Olivia</a></li><li><a href="model-belen.html">Belen</a></li><li><a href="model-mayu.html">Mayu</a></li><li><a href="model-taha.html">Taha</a></li><li><a href="model-delilah.html">Delilah</a></li><li><a href="model-micol.html">Micol</a></li><li><a href="model-anna-italiano.html">Anna Italiano</a></li><li><a href="model-kate.html">Kate</a></li><li><a href="model-martina.html">Martina</a></li><li><a href="model-sherly.html">Sherly</a></li></ul></li>
+        <li><a href="engagements.html">Engagements</a></li>
+        <li><a href="events.html">Events</a><button class="sub-toggle" type="button" aria-label="Events dropdown" aria-expanded="false" aria-controls="events-menu"></button><ul class="sub-list" id="events-menu" hidden><li><a href="events.html#joey-aapi">J. Ehren · AAPI</a></li><li><a href="events.html#joey-hhm">J. Ehren · HHM</a></li><li><a href="events.html#joey-show">J. Ehren Show</a></li><li><a href="events.html#velvet-noir">Velvet Noir FXP</a></li><li><a href="events.html#fogo">Fogo at Carnaval 2026</a></li><li><a href="events.html#carnaval-2025">Carnaval 2025</a></li><li><a href="events.html#chavalos">Chavalos</a></li><li><a href="events.html#lowrider-parade">Lowrider Parade</a></li></ul></li>
         <li><a href="about.html">About</a></li>
-        <li><a href="contact.html">Contact</a></li>
       </ul>
-      <a href="https://instagram.com/threepinfork" target="_blank" rel="noopener noreferrer" class="nav-instagram" aria-label="Instagram">
-        <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
-      </a>
-      <div class="menu-toggle"><span></span><span></span><span></span></div>
-    </div>
-  </nav>
-
-  <section class="model-profile">
-    <div class="model-profile-container">
-      <div class="model-description">
-        <h1 class="model-name">Donna</h1>
-        <div class="model-bio">
-          <p>Donna brings a refined elegance and natural grace to every photoshoot. With her striking features and expressive presence, she captures both strength and softness in her work, creating compelling imagery that resonates with authenticity.</p>
-          <p>Her portfolio showcases a sophisticated understanding of light, movement, and emotion. Whether in editorial digitals or creative concepts, Donna's professionalism and artistic sensibility make her an exceptional collaborator for any creative vision.</p>
+    </nav>
+    <a class="contact-link" href="contact.html">Contact</a>
+  </header>
+  <main id="main" tabindex="-1">
+    <h1 class="page-title">Donna</h1>
+    <section class="profile-details prose" aria-label="Model details">
+      <p>Donna brings a refined elegance and natural grace to every photoshoot. With her striking features and expressive presence, she captures both strength and softness in her work, creating compelling imagery that resonates with authenticity.</p>
+      <p>Her portfolio showcases a sophisticated understanding of light, movement, and emotion. Whether in editorial digitals or creative concepts, Donna's professionalism and artistic sensibility make her an exceptional collaborator for any creative vision.</p>
+      <ul class="measurements" aria-label="Measurements"><li>Height 5'5'' / 165 CM</li><li>Shoe EUR 38</li></ul>
+      <div class="profile-links"><a class="text-link" href="https://instagram.com/stokarella">Instagram</a><a class="text-link" href="mailto:donna_fung@yahoo.com">Email</a></div>
+    </section>
+    <section class="photo-grid" aria-label="Donna portfolio">
+      <article class="tile" id="portraits" tabindex="-1">
+        <figure class="tile-cover"><img src="portfolio-assets/8093c51acaa97e2e03099ad9.jpg" alt="Donna · Portraits" fetchpriority="high" decoding="async"></figure>
+        <h2 class="tile-name">Donna · Portraits</h2>
+      </article>
+      <article class="tile" id="donna-donna-downtown" tabindex="-1">
+        <button class="tile-cover" type="button" aria-label="View series: Downtown" aria-expanded="false" aria-controls="series-donna-donna-downtown"><img src="portfolio-assets/ec43f0ffb5f0ef44462b8354.jpg" alt="Downtown" fetchpriority="high" decoding="async"></button>
+        <h2 class="tile-name">Downtown</h2>
+      </article>
+      <section class="series-panel" id="series-donna-donna-downtown" aria-label="Downtown" hidden>
+        <div class="series-photos">
+          <img src="portfolio-assets/50a174aa2bdd69dae4cc06f2.jpg" alt="Downtown, photograph 2" loading="lazy" decoding="async">
+          <img src="portfolio-assets/9e9f26d2e30c2a489ebd6ab1.jpg" alt="Downtown, photograph 3" loading="lazy" decoding="async">
+          <img src="portfolio-assets/9b40646cdf5d29b1cc5a8c3d.jpg" alt="Downtown, photograph 4" loading="lazy" decoding="async">
+          <img src="portfolio-assets/f64c0c3c3f510922740f23ca.jpg" alt="Downtown, photograph 5" loading="lazy" decoding="async">
+          <img src="portfolio-assets/9a69b6b67ed4bb4e17497da9.jpg" alt="Downtown, photograph 6" loading="lazy" decoding="async">
+          <img src="portfolio-assets/5055ccb3b781a1256e17d633.jpg" alt="Downtown, photograph 7" loading="lazy" decoding="async">
+          <img src="portfolio-assets/92b348c973a471b50d6b8639.jpg" alt="Downtown, photograph 8" loading="lazy" decoding="async">
+          <img src="portfolio-assets/897886ca9cf23a7631c1e469.jpg" alt="Downtown, photograph 9" loading="lazy" decoding="async">
+          <img src="portfolio-assets/7aca9390cc19298981b9d550.jpg" alt="Downtown, photograph 10" loading="lazy" decoding="async">
+          <img src="portfolio-assets/dddaa719b1e1cd70a03ec1a2.jpg" alt="Downtown, photograph 11" loading="lazy" decoding="async">
+          <img src="portfolio-assets/ed5fa5b2f4dfb04392826541.jpg" alt="Downtown, photograph 12" loading="lazy" decoding="async">
+          <img src="portfolio-assets/f60ec8c64a087f9d0f80d046.jpg" alt="Downtown, photograph 13" loading="lazy" decoding="async">
+          <img src="portfolio-assets/fbcdc22038686b7ca888c255.jpg" alt="Downtown, photograph 14" loading="lazy" decoding="async">
         </div>
-        <div class="model-stats">
-          <span>Height 5'5'' / 165 CM</span>
-          <span class="stats-divider">|</span>
-          <span>Shoe EUR 38</span>
+      </section>
+      <article class="tile" id="donna-donna-nopa" tabindex="-1">
+        <button class="tile-cover" type="button" aria-label="View series: Nopa" aria-expanded="false" aria-controls="series-donna-donna-nopa"><img src="portfolio-assets/6c4b4dc3bcf92c39c3bbec96.jpg" alt="Nopa" fetchpriority="high" decoding="async"></button>
+        <h2 class="tile-name">Nopa</h2>
+      </article>
+      <section class="series-panel" id="series-donna-donna-nopa" aria-label="Nopa" hidden>
+        <div class="series-photos">
+          <img src="portfolio-assets/708c3bf4207b994fd7dfbe23.jpg" alt="Nopa, photograph 2" loading="lazy" decoding="async">
+          <img src="portfolio-assets/44c880fce15777b87e28eb18.jpg" alt="Nopa, photograph 3" loading="lazy" decoding="async">
+          <img src="portfolio-assets/fb882ce61199147fc9f229a8.jpg" alt="Nopa, photograph 4" loading="lazy" decoding="async">
+          <img src="portfolio-assets/674c1442f44002553341651d.jpg" alt="Nopa, photograph 5" loading="lazy" decoding="async">
+          <img src="portfolio-assets/c858c92e61922d38a8ed10e4.jpg" alt="Nopa, photograph 6" loading="lazy" decoding="async">
+          <img src="portfolio-assets/74fd03fcaf526ea4aec6c663.jpg" alt="Nopa, photograph 7" loading="lazy" decoding="async">
+          <img src="portfolio-assets/ae3243816ceb5ce4818b75ff.jpg" alt="Nopa, photograph 8" loading="lazy" decoding="async">
+          <img src="portfolio-assets/0255a0382fbbd5d9a36cd7b5.jpg" alt="Nopa, photograph 9" loading="lazy" decoding="async">
+          <img src="portfolio-assets/3f1cf8c2354917cc7dd60a8b.jpg" alt="Nopa, photograph 10" loading="lazy" decoding="async">
+          <img src="portfolio-assets/50d13f510d1e260c4a0027fe.jpg" alt="Nopa, photograph 11" loading="lazy" decoding="async">
+          <img src="portfolio-assets/2983987bc1b00ad26e24fe74.jpg" alt="Nopa, photograph 12" loading="lazy" decoding="async">
+          <img src="portfolio-assets/433e0bcdefb6013e9cce507c.jpg" alt="Nopa, photograph 13" loading="lazy" decoding="async">
+          <img src="portfolio-assets/95d21f31327d8dfc8b32a84d.jpg" alt="Nopa, photograph 14" loading="lazy" decoding="async">
         </div>
-        <div class="model-contact-buttons">
-          <a href="https://instagram.com/stokarella" target="_blank" rel="noopener noreferrer" class="contact-btn instagram-btn">
-            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
-            Instagram
-          </a>
-          <a href="mailto:donna_fung@yahoo.com" class="contact-btn email-btn">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
-            Email
-          </a>
+      </section>
+      <article class="tile" id="donna-donna-red" tabindex="-1">
+        <button class="tile-cover" type="button" aria-label="View series: In Red" aria-expanded="false" aria-controls="series-donna-donna-red"><img src="portfolio-assets/1176f5611966e6dc06eacb72.jpg" alt="In Red" loading="lazy" decoding="async"></button>
+        <h2 class="tile-name">In Red</h2>
+      </article>
+      <section class="series-panel" id="series-donna-donna-red" aria-label="In Red" hidden>
+        <div class="series-photos">
+          <img src="portfolio-assets/747a2bf37785cdae19b4483a.jpg" alt="In Red, photograph 2" loading="lazy" decoding="async">
+          <img src="portfolio-assets/bb5976dc4796fcb8586018e7.jpg" alt="In Red, photograph 3" loading="lazy" decoding="async">
+          <img src="portfolio-assets/744885df13b8f34526a6a1e1.jpg" alt="In Red, photograph 4" loading="lazy" decoding="async">
+          <img src="portfolio-assets/9cd4af5ea5d2e7522fbbac0f.jpg" alt="In Red, photograph 5" loading="lazy" decoding="async">
+          <img src="portfolio-assets/ee47e519de17e5653af6710c.jpg" alt="In Red, photograph 6" loading="lazy" decoding="async">
+          <img src="portfolio-assets/1f41815313ab606b2a3f47a1.jpg" alt="In Red, photograph 7" loading="lazy" decoding="async">
+          <img src="portfolio-assets/2976eb26c9d9e44855fb3ba9.jpg" alt="In Red, photograph 8" loading="lazy" decoding="async">
+          <img src="portfolio-assets/ff5eb0878f62197982b886f2.jpg" alt="In Red, photograph 9" loading="lazy" decoding="async">
+          <img src="portfolio-assets/381af3bb11862386595980b6.jpg" alt="In Red, photograph 10" loading="lazy" decoding="async">
+          <img src="portfolio-assets/b04692878655753edd019382.jpg" alt="In Red, photograph 11" loading="lazy" decoding="async">
         </div>
-      </div>
-      <div class="model-main-photo">
-        <img src="images/models/Donna/Main.jpg" alt="Donna">
-      </div>
-    </div>
-  </section>
-
-  <section class="model-page-gallery">
-    <h2 class="gallery-title">Portfolio</h2>
-    <div class="model-categories-grid">
-      <div class="category-card" data-category="digitals">
-        <img src="images/models/Donna/Digitals/Main.jpg" alt="Digitals">
-        <div class="category-overlay"><span class="category-name">Digitals</span></div>
-      </div>
-    </div>
-  </section>
-
-  <div id="category-images" style="display: none;">
-    <div data-category="digitals">
-      <img data-src="images/models/Donna/Digitals/Main.jpg">
-      <img data-src="images/models/Donna/Digitals/ donna_pt2 (2 of 3).jpg">
-      <img data-src="images/models/Donna/Digitals/ donna_pt2 (3 of 3).jpg">
-      <img data-src="images/models/Donna/Digitals/donna (1 of 3).jpg">
-      <img data-src="images/models/Donna/Digitals/donna (1 of 6).jpg">
-      <img data-src="images/models/Donna/Digitals/donna (2 of 3).jpg">
-      <img data-src="images/models/Donna/Digitals/donna (3 of 6).jpg">
-      <img data-src="images/models/Donna/Digitals/donna (4 of 6).jpg">
-      <img data-src="images/models/Donna/Digitals/donna (5 of 6).jpg">
-      <img data-src="images/models/Donna/Digitals/donna (6 of 6).jpg">
-    </div>
-  </div>
-
-  <div class="modal" id="imageModal">
-    <span class="modal-close">&times;</span>
-    <img class="modal-content" id="modalImage" src="" alt="">
-    <div class="modal-nav"><button class="modal-prev">‹</button><button class="modal-next">›</button></div>
-    <div class="modal-thumbnails" id="modalThumbnails"></div>
-  </div>
-
-  <section class="big-wordmark"><span>THREEPINFORK</span></section>
+      </section>
+      <article class="tile" id="donna-donna-beach" tabindex="-1">
+        <button class="tile-cover" type="button" aria-label="View series: On the Beach" aria-expanded="false" aria-controls="series-donna-donna-beach"><img src="portfolio-assets/ce2f9052876a325314eea220.jpg" alt="On the Beach" loading="lazy" decoding="async"></button>
+        <h2 class="tile-name">On the Beach</h2>
+      </article>
+      <section class="series-panel" id="series-donna-donna-beach" aria-label="On the Beach" hidden>
+        <div class="series-photos">
+          <img src="portfolio-assets/17e464a663d1678a3f059aa7.jpg" alt="On the Beach, photograph 2" loading="lazy" decoding="async">
+          <img src="portfolio-assets/4f1c284da0f6f11abb6be4a2.jpg" alt="On the Beach, photograph 3" loading="lazy" decoding="async">
+          <img src="portfolio-assets/d9b6bce84dac1de13a05337e.jpg" alt="On the Beach, photograph 4" loading="lazy" decoding="async">
+          <img src="portfolio-assets/548f1115ee1b22440710c3d4.jpg" alt="On the Beach, photograph 5" loading="lazy" decoding="async">
+          <img src="portfolio-assets/900ee5827f231b5ab5a019fb.jpg" alt="On the Beach, photograph 6" loading="lazy" decoding="async">
+          <img src="portfolio-assets/f066a1791107fe9b379960ac.jpg" alt="On the Beach, photograph 7" loading="lazy" decoding="async">
+          <img src="portfolio-assets/1f151f8b99a450d4333c33b9.jpg" alt="On the Beach, photograph 8" loading="lazy" decoding="async">
+          <img src="portfolio-assets/ab0491eee10e1ab47e2bcc3f.jpg" alt="On the Beach, photograph 9" loading="lazy" decoding="async">
+          <img src="portfolio-assets/f7a6bcba8df2612842586b8f.jpg" alt="On the Beach, photograph 10" loading="lazy" decoding="async">
+          <img src="portfolio-assets/735f67f537c0917637a34dd8.jpg" alt="On the Beach, photograph 11" loading="lazy" decoding="async">
+          <img src="portfolio-assets/7fed9888639e8b5139d97d73.jpg" alt="On the Beach, photograph 12" loading="lazy" decoding="async">
+          <img src="portfolio-assets/9588c066d0b25db9a1e5b00d.jpg" alt="On the Beach, photograph 13" loading="lazy" decoding="async">
+        </div>
+      </section>
+    </section>
+  </main>
   <footer class="footer">
-    <p>© 2026 ThreePinFork — San Francisco</p>
-    <div class="footer-links">
-      <a href="https://instagram.com/threepinfork" target="_blank" rel="noopener">Instagram</a>
-      <a href="about.html">About</a>
-      <a href="contact.html">Contact</a>
-    </div>
-    <a href="#top">Back to Top  ↑</a>
+    <span>© ThreePinFork</span>
+    <a href="https://www.instagram.com/threepinfork/">Instagram</a>
   </footer>
-
-  <script src="script.js"></script>
-  <script src="model-slideshow.js"></script>
 </body>
 </html>

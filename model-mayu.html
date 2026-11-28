@@ -1,107 +1,48 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0a0a0a">
   <title>Mayu — ThreePinFork</title>
-  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="portfolio.css?v=1">
+  <script src="portfolio.js?v=1" defer></script>
 </head>
-<body>
-  <nav class="minimal-nav">
-    <div class="nav-wrapper">
-      <a href="index.html" class="logo">ThreePinFork</a>
-      <ul class="nav-menu">
-        <li><a href="index.html">Overview</a></li>
-        <li><a href="portraits.html">Portraits</a></li>
-        <li><a href="dance.html">Dance</a></li>
-        <li><a href="engagement.html">Engagement</a></li>
-        <li><a href="fashion.html">Fashion</a></li>
-        <li><a href="models.html" class="active">Models</a></li>
+<body class="models">
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="header">
+    <a class="wordmark" href="index.html">ThreePinFork</a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-navigation">Menu</button>
+    <nav class="site-nav" id="site-navigation" aria-label="Main navigation" data-open="false">
+      <ul class="nav-list">
+        <li><a href="editorial.html">Editorial</a></li>
+        <li><a href="digitals.html">Digitals</a></li>
+        <li><a href="models.html" aria-current="page">Models</a><button class="sub-toggle" type="button" aria-label="Models dropdown" aria-expanded="false" aria-controls="models-menu"></button><ul class="sub-list" id="models-menu" hidden><li><a href="model-miri.html">Miri</a></li><li><a href="model-emma.html">Emma</a></li><li><a href="model-donna.html">Donna</a></li><li><a href="model-isabella.html">Isabella</a></li><li><a href="model-olivia.html">Olivia</a></li><li><a href="model-belen.html">Belen</a></li><li><a href="model-mayu.html">Mayu</a></li><li><a href="model-taha.html">Taha</a></li><li><a href="model-delilah.html">Delilah</a></li><li><a href="model-micol.html">Micol</a></li><li><a href="model-anna-italiano.html">Anna Italiano</a></li><li><a href="model-kate.html">Kate</a></li><li><a href="model-martina.html">Martina</a></li><li><a href="model-sherly.html">Sherly</a></li></ul></li>
+        <li><a href="engagements.html">Engagements</a></li>
+        <li><a href="events.html">Events</a><button class="sub-toggle" type="button" aria-label="Events dropdown" aria-expanded="false" aria-controls="events-menu"></button><ul class="sub-list" id="events-menu" hidden><li><a href="events.html#joey-aapi">J. Ehren · AAPI</a></li><li><a href="events.html#joey-hhm">J. Ehren · HHM</a></li><li><a href="events.html#joey-show">J. Ehren Show</a></li><li><a href="events.html#velvet-noir">Velvet Noir FXP</a></li><li><a href="events.html#fogo">Fogo at Carnaval 2026</a></li><li><a href="events.html#carnaval-2025">Carnaval 2025</a></li><li><a href="events.html#chavalos">Chavalos</a></li><li><a href="events.html#lowrider-parade">Lowrider Parade</a></li></ul></li>
         <li><a href="about.html">About</a></li>
-        <li><a href="contact.html">Contact</a></li>
       </ul>
-      <a href="https://instagram.com/threepinfork" target="_blank" rel="noopener noreferrer" class="nav-instagram" aria-label="Instagram">
-        <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
-      </a>
-      <div class="menu-toggle"><span></span><span></span><span></span></div>
-    </div>
-  </nav>
-
-  <section class="model-profile">
-    <div class="model-profile-container">
-      <div class="model-description">
-        <h1 class="model-name">Mayu</h1>
-        <div class="model-bio">
-          <p>Mayu brings a refined elegance and versatile presence to editorial and commercial work. Her distinctive look and natural poise make her a compelling presence in both fashion and beauty photography.</p>
-          <p>With a keen eye for detail and an adaptable style, Mayu excels in showcasing apparel and accessories, bringing each piece to life with sophistication and grace.</p>
-        </div>
-        <div class="model-stats">
-          <span>Height 156 CM</span>
-          <span class="stats-divider">|</span>
-          <span>Shoe EUR 38</span>
-        </div>
-        <div class="model-contact-buttons">
-          <a href="mailto:mayuizumid@gmail.com" class="contact-btn email-btn">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
-            Email
-          </a>
-        </div>
-      </div>
-      <div class="model-main-photo">
-        <img src="images/models/Mayu/main.jpg" alt="Mayu">
-      </div>
-    </div>
-  </section>
-
-  <section class="model-page-gallery">
-    <h2 class="gallery-title">Portfolio</h2>
-    <div class="model-categories-grid">
-      <div class="category-card" data-category="apparel">
-        <img src="images/models/Mayu/Apparel/Main.jpg" alt="Apparel">
-        <div class="category-overlay"><span class="category-name">Apparel</span></div>
-      </div>
-      <div class="category-card" data-category="jewelry">
-        <img src="images/models/Mayu/Jewelry/Main.jpg" alt="Jewelry">
-        <div class="category-overlay"><span class="category-name">Jewelry</span></div>
-      </div>
-    </div>
-  </section>
-
-  <div id="category-images" style="display: none;">
-    <div data-category="apparel">
-      <img data-src="images/models/Mayu/Apparel/Main.jpg">
-      <img data-src="images/models/Mayu/Apparel/Mayu (14 of 17).jpg">
-      <img data-src="images/models/Mayu/Apparel/Mayu (5 of 8).jpg">
-      <img data-src="images/models/Mayu/Apparel/Mayu (8 of 8).jpg">
-    </div>
-    <div data-category="jewelry">
-      <img data-src="images/models/Mayu/Jewelry/Main.jpg">
-      <img data-src="images/models/Mayu/Jewelry/Mayu (6 of 8).jpg">
-      <img data-src="images/models/Mayu/Jewelry/Mayu (7 of 17).jpg">
-      <img data-src="images/models/Mayu/Jewelry/Mayu (8 of 8).jpg">
-      <img data-src="images/models/Mayu/Jewelry/mayu.jpg">
-    </div>
-  </div>
-
-  <div class="modal" id="imageModal">
-    <span class="modal-close">&times;</span>
-    <img class="modal-content" id="modalImage" src="" alt="">
-    <div class="modal-nav"><button class="modal-prev">‹</button><button class="modal-next">›</button></div>
-    <div class="modal-thumbnails" id="modalThumbnails"></div>
-  </div>
-
-  <section class="big-wordmark"><span>THREEPINFORK</span></section>
+    </nav>
+    <a class="contact-link" href="contact.html">Contact</a>
+  </header>
+  <main id="main" tabindex="-1">
+    <h1 class="page-title">Mayu</h1>
+    <section class="profile-details prose" aria-label="Model details">
+      <p>Mayu brings a refined elegance and versatile presence to editorial and commercial work. Her distinctive look and natural poise make her a compelling presence in both fashion and beauty photography.</p>
+      <p>With a keen eye for detail and an adaptable style, Mayu excels in showcasing apparel and accessories, bringing each piece to life with sophistication and grace.</p>
+      <ul class="measurements" aria-label="Measurements"><li>Height 156 CM</li><li>Shoe EUR 38</li></ul>
+      <div class="profile-links"><a class="text-link" href="mailto:mayuizumid@gmail.com">Email</a></div>
+    </section>
+    <section class="photo-grid" aria-label="Mayu portfolio">
+      <article class="tile"><figure class="tile-cover"><img src="portfolio-assets/27d733bf34e2bf4373b91d1a.jpg" alt="Mayu, photograph 1" fetchpriority="high" decoding="async"></figure></article>
+      <article class="tile"><figure class="tile-cover"><img src="portfolio-assets/53c6e22e1f896da53222625f.jpg" alt="Mayu, photograph 2" fetchpriority="high" decoding="async"></figure></article>
+      <article class="tile"><figure class="tile-cover"><img src="portfolio-assets/c07b36cdd9f8f9a49dc633ad.jpg" alt="Mayu, photograph 3" fetchpriority="high" decoding="async"></figure></article>
+      <article class="tile"><figure class="tile-cover"><img src="portfolio-assets/cbc967dd4bd512a61362a297.jpg" alt="Mayu, photograph 4" loading="lazy" decoding="async"></figure></article>
+    </section>
+  </main>
   <footer class="footer">
-    <p>© 2026 ThreePinFork — San Francisco</p>
-    <div class="footer-links">
-      <a href="https://instagram.com/threepinfork" target="_blank" rel="noopener">Instagram</a>
-      <a href="about.html">About</a>
-      <a href="contact.html">Contact</a>
-    </div>
-    <a href="#top">Back to Top  ↑</a>
+    <span>© ThreePinFork</span>
+    <a href="https://www.instagram.com/threepinfork/">Instagram</a>
   </footer>
-
-  <script src="script.js"></script>
-  <script src="model-slideshow.js"></script>
 </body>
 </html>

@@ -1,129 +1,138 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0a0a0a">
   <title>Isabella — ThreePinFork</title>
-  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="portfolio.css?v=1">
+  <script src="portfolio.js?v=1" defer></script>
 </head>
-<body>
-  <nav class="minimal-nav">
-    <div class="nav-wrapper">
-      <a href="index.html" class="logo">ThreePinFork</a>
-      <ul class="nav-menu">
-        <li><a href="index.html">Overview</a></li>
-        <li><a href="portraits.html">Portraits</a></li>
-        <li><a href="dance.html">Dance</a></li>
-        <li><a href="engagement.html">Engagement</a></li>
-        <li><a href="fashion.html">Fashion</a></li>
-        <li><a href="models.html" class="active">Models</a></li>
+<body class="models">
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="header">
+    <a class="wordmark" href="index.html">ThreePinFork</a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-navigation">Menu</button>
+    <nav class="site-nav" id="site-navigation" aria-label="Main navigation" data-open="false">
+      <ul class="nav-list">
+        <li><a href="editorial.html">Editorial</a></li>
+        <li><a href="digitals.html">Digitals</a></li>
+        <li><a href="models.html" aria-current="page">Models</a><button class="sub-toggle" type="button" aria-label="Models dropdown" aria-expanded="false" aria-controls="models-menu"></button><ul class="sub-list" id="models-menu" hidden><li><a href="model-miri.html">Miri</a></li><li><a href="model-emma.html">Emma</a></li><li><a href="model-donna.html">Donna</a></li><li><a href="model-isabella.html">Isabella</a></li><li><a href="model-olivia.html">Olivia</a></li><li><a href="model-belen.html">Belen</a></li><li><a href="model-mayu.html">Mayu</a></li><li><a href="model-taha.html">Taha</a></li><li><a href="model-delilah.html">Delilah</a></li><li><a href="model-micol.html">Micol</a></li><li><a href="model-anna-italiano.html">Anna Italiano</a></li><li><a href="model-kate.html">Kate</a></li><li><a href="model-martina.html">Martina</a></li><li><a href="model-sherly.html">Sherly</a></li></ul></li>
+        <li><a href="engagements.html">Engagements</a></li>
+        <li><a href="events.html">Events</a><button class="sub-toggle" type="button" aria-label="Events dropdown" aria-expanded="false" aria-controls="events-menu"></button><ul class="sub-list" id="events-menu" hidden><li><a href="events.html#joey-aapi">J. Ehren · AAPI</a></li><li><a href="events.html#joey-hhm">J. Ehren · HHM</a></li><li><a href="events.html#joey-show">J. Ehren Show</a></li><li><a href="events.html#velvet-noir">Velvet Noir FXP</a></li><li><a href="events.html#fogo">Fogo at Carnaval 2026</a></li><li><a href="events.html#carnaval-2025">Carnaval 2025</a></li><li><a href="events.html#chavalos">Chavalos</a></li><li><a href="events.html#lowrider-parade">Lowrider Parade</a></li></ul></li>
         <li><a href="about.html">About</a></li>
-        <li><a href="contact.html">Contact</a></li>
       </ul>
-      <a href="https://instagram.com/threepinfork" target="_blank" rel="noopener noreferrer" class="nav-instagram" aria-label="Instagram">
-        <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
-      </a>
-      <div class="menu-toggle"><span></span><span></span><span></span></div>
-    </div>
-  </nav>
-
-  <section class="model-profile">
-    <div class="model-profile-container">
-      <div class="model-description">
-        <h1 class="model-name">Isabella</h1>
-        <div class="model-bio">
-          <p>Born and raised in San Francisco, Isabella draws inspiration from the Bay’s distinctive street style and the jewelry culture that emerges from it. She brings a captivating presence to every shoot, seamlessly transitioning between high fashion elegance and approachable warmth. With her versatile look and natural ability to connect with the camera, she effortlessly embodies both bold editorial concepts and intimate portrait moments…</p>
+    </nav>
+    <a class="contact-link" href="contact.html">Contact</a>
+  </header>
+  <main id="main" tabindex="-1">
+    <h1 class="page-title">Isabella</h1>
+    <section class="profile-details prose" aria-label="Model details">
+      <p>Born and raised in San Francisco, Isabella draws inspiration from the Bay’s distinctive street style and the jewelry culture that emerges from it. She brings a captivating presence to every shoot, seamlessly transitioning between high fashion elegance and approachable warmth. With her versatile look and natural ability to connect with the camera, she effortlessly embodies both bold editorial concepts and intimate portrait moments…</p>
+      <ul class="measurements" aria-label="Measurements"><li>Height 5'5'' / 165 CM</li><li>Shoe EUR 39</li></ul>
+      <div class="profile-links"><a class="text-link" href="https://www.instagram.com/isabellasantaana/">Instagram</a><a class="text-link" href="mailto:isabellaasantana3@gmail.com">Email</a></div>
+    </section>
+    <section class="photo-grid" aria-label="Isabella portfolio">
+      <article class="tile" id="portraits" tabindex="-1">
+        <figure class="tile-cover"><img src="portfolio-assets/e2780068fd0f1493d63791fe.jpg" alt="Isabella · Portraits" fetchpriority="high" decoding="async"></figure>
+        <h2 class="tile-name">Isabella · Portraits</h2>
+      </article>
+      <article class="tile" id="collection-2" tabindex="-1">
+        <button class="tile-cover" type="button" aria-label="View series: Digitals" aria-expanded="false" aria-controls="series-collection-2"><img src="portfolio-assets/66f1f5b4cee8dfcb6c8e5f90.jpg" alt="Digitals" fetchpriority="high" decoding="async"></button>
+        <h2 class="tile-name">Digitals</h2>
+      </article>
+      <section class="series-panel" id="series-collection-2" aria-label="Digitals" hidden>
+        <div class="series-photos">
+          <img src="portfolio-assets/89863ceec4e8a3e8c12f9b6f.jpg" alt="Digitals, photograph 2" loading="lazy" decoding="async">
+          <img src="portfolio-assets/bbca8b4b0f51f1bbdb2d5654.jpg" alt="Digitals, photograph 3" loading="lazy" decoding="async">
+          <img src="portfolio-assets/cce757cdc04e36974f233bf8.jpg" alt="Digitals, photograph 4" loading="lazy" decoding="async">
+          <img src="portfolio-assets/e6aad90df72443bcdd0d0f94.jpg" alt="Digitals, photograph 5" loading="lazy" decoding="async">
+          <img src="portfolio-assets/4b592b5d7a6cdfe2e4532575.jpg" alt="Digitals, photograph 6" loading="lazy" decoding="async">
+          <img src="portfolio-assets/d9f2d26610c57787a772bf39.jpg" alt="Digitals, photograph 7" loading="lazy" decoding="async">
+          <img src="portfolio-assets/4fa5587d56d5c142597a1b6a.jpg" alt="Digitals, photograph 8" loading="lazy" decoding="async">
+          <img src="portfolio-assets/4d8654ee0e63eb9ed59842c5.jpg" alt="Digitals, photograph 9" loading="lazy" decoding="async">
+          <img src="portfolio-assets/d15340d13fb8df9904216e16.jpg" alt="Digitals, photograph 10" loading="lazy" decoding="async">
         </div>
-        <div class="model-stats">
-          <span>Height 5'5'' / 165 CM</span>
-          <span class="stats-divider">|</span>
-          <span>Shoe EUR 39</span>
+      </section>
+      <article class="tile" id="collection-3" tabindex="-1">
+        <button class="tile-cover" type="button" aria-label="View series: Jewelry" aria-expanded="false" aria-controls="series-collection-3"><img src="portfolio-assets/61dd6f15b0e9c4d0b39f0b08.jpg" alt="Jewelry" fetchpriority="high" decoding="async"></button>
+        <h2 class="tile-name">Jewelry</h2>
+      </article>
+      <section class="series-panel" id="series-collection-3" aria-label="Jewelry" hidden>
+        <div class="series-photos">
+          <img src="portfolio-assets/efbf3e27fa3fa6519595d851.jpg" alt="Jewelry, photograph 2" loading="lazy" decoding="async">
+          <img src="portfolio-assets/82a41b298ed52c33cdeb737f.jpg" alt="Jewelry, photograph 3" loading="lazy" decoding="async">
+          <img src="portfolio-assets/61d852b0889804904cb5ba1d.jpg" alt="Jewelry, photograph 4" loading="lazy" decoding="async">
+          <img src="portfolio-assets/5e7d983890acfdadc01d3896.jpg" alt="Jewelry, photograph 5" loading="lazy" decoding="async">
+          <img src="portfolio-assets/7f120018b48c3b054c112322.jpg" alt="Jewelry, photograph 6" loading="lazy" decoding="async">
         </div>
-        <div class="model-contact-buttons">
-          <a href="https://www.instagram.com/isabellasantaana/" target="_blank" rel="noopener noreferrer" class="contact-btn instagram-btn">
-            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
-            Instagram
-          </a>
-          <a href="mailto:isabellaasantana3@gmail.com" class="contact-btn email-btn">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
-            Email
-          </a>
+      </section>
+      <article class="tile" id="collection-4" tabindex="-1">
+        <button class="tile-cover" type="button" aria-label="View series: Pink" aria-expanded="false" aria-controls="series-collection-4"><img src="portfolio-assets/5994da49e1c6799ed637e218.jpg" alt="Pink" loading="lazy" decoding="async"></button>
+        <h2 class="tile-name">Pink</h2>
+      </article>
+      <section class="series-panel" id="series-collection-4" aria-label="Pink" hidden>
+        <div class="series-photos">
+          <img src="portfolio-assets/a97c6a69defd4094d4f1098a.jpg" alt="Pink, photograph 2" loading="lazy" decoding="async">
+          <img src="portfolio-assets/24057310e7b427a5e1b9d27d.jpg" alt="Pink, photograph 3" loading="lazy" decoding="async">
+          <img src="portfolio-assets/934fd8b29fd5731c86b2d75d.jpg" alt="Pink, photograph 4" loading="lazy" decoding="async">
+          <img src="portfolio-assets/508fd723583bfd925d27dcb0.jpg" alt="Pink, photograph 5" loading="lazy" decoding="async">
+          <img src="portfolio-assets/94827cfd02ae8fa9579216e6.jpg" alt="Pink, photograph 6" loading="lazy" decoding="async">
         </div>
-      </div>
-      <div class="model-main-photo">
-        <img src="images/models/Isabella/Isabella_ Main.jpg" alt="Isabella">
-      </div>
-    </div>
-  </section>
-
-  <section class="model-page-gallery">
-    <h2 class="gallery-title">Portfolio</h2>
-    <div class="model-categories-grid">
-      <div class="category-card" data-category="digitals">
-        <img src="images/models/Isabella/Isabella Digitals/Isbella_digital_main.jpg" alt="Isabella Digitals">
-        <div class="category-overlay"><span class="category-name">Digitals</span></div>
-      </div>
-      <div class="category-card" data-category="jewelry">
-        <img src="images/models/Isabella/Isabella_Jewelry/Isabella_jewelry_main.jpg" alt="Isabella Jewelry">
-        <div class="category-overlay"><span class="category-name">Jewelry</span></div>
-      </div>
-      <div class="category-card" data-category="apparel">
-        <img src="images/models/Isabella/Isabella_Pink/Isabella_pink_main.jpg" alt="Isabella Apparel">
-        <div class="category-overlay"><span class="category-name">Apparel</span></div>
-      </div>
-    </div>
-  </section>
-
-  <div id="category-images" style="display: none;">
-    <div data-category="digitals">
-      <img data-src="images/models/Isabella/Isabella Digitals/Isbella_digital_main.jpg">
-      <img data-src="images/models/Isabella/Isabella Digitals/Isabella (42 of 140).jpg">
-      <img data-src="images/models/Isabella/Isabella Digitals/Isabella (43 of 140).jpg">
-      <img data-src="images/models/Isabella/Isabella Digitals/Isabella (52 of 140).jpg">
-      <img data-src="images/models/Isabella/Isabella Digitals/Isabella (63 of 140).jpg">
-      <img data-src="images/models/Isabella/Isabella Digitals/Isabella (66 of 140).jpg">
-      <img data-src="images/models/Isabella/Isabella Digitals/Isabella (67 of 140).jpg">
-      <img data-src="images/models/Isabella/Isabella Digitals/Isabella (68 of 140).jpg">
-      <img data-src="images/models/Isabella/Isabella Digitals/Isabella (69 of 140).jpg">
-      <img data-src="images/models/Isabella/Isabella Digitals/Isabella (77 of 140).jpg">
-    </div>
-    <div data-category="jewelry">
-      <img data-src="images/models/Isabella/Isabella_Jewelry/Isabella_jewelry_main.jpg">
-      <img data-src="images/models/Isabella/Isabella_Jewelry/Isabella (106 of 140).jpg">
-      <img data-src="images/models/Isabella/Isabella_Jewelry/Isabella (111 of 140).jpg">
-      <img data-src="images/models/Isabella/Isabella_Jewelry/Isabella (115 of 140).jpg">
-      <img data-src="images/models/Isabella/Isabella_Jewelry/Isabella (117 of 140).jpg">
-      <img data-src="images/models/Isabella/Isabella_Jewelry/Isabella (123 of 140).jpg">
-    </div>
-    <div data-category="apparel">
-      <img data-src="images/models/Isabella/Isabella_Pink/Isabella_pink_main.jpg">
-      <img data-src="images/models/Isabella/Isabella_Pink/Isabella (135 of 140).jpg">
-      <img data-src="images/models/Isabella/Isabella_Pink/Isabella (136 of 140).jpg">
-      <img data-src="images/models/Isabella/Isabella_Pink/Isabella (137 of 140).jpg">
-      <img data-src="images/models/Isabella/Isabella_Pink/Isabella (138 of 140).jpg">
-      <img data-src="images/models/Isabella/Isabella_Pink/Isabella (139 of 140).jpg">
-    </div>
-  </div>
-
-  <div class="modal" id="imageModal">
-    <span class="modal-close">&times;</span>
-    <img class="modal-content" id="modalImage" src="" alt="">
-    <div class="modal-nav"><button class="modal-prev">‹</button><button class="modal-next">›</button></div>
-    <div class="modal-thumbnails" id="modalThumbnails"></div>
-  </div>
-
-  <section class="big-wordmark"><span>THREEPINFORK</span></section>
+      </section>
+      <article class="tile" id="collection-5" tabindex="-1">
+        <button class="tile-cover" type="button" aria-label="View series: Vogue edit" aria-expanded="false" aria-controls="series-collection-5"><img src="portfolio-assets/28c12b34f24c1568762ad431.jpg" alt="Vogue edit" loading="lazy" decoding="async"></button>
+        <h2 class="tile-name">Vogue edit</h2>
+      </article>
+      <section class="series-panel" id="series-collection-5" aria-label="Vogue edit" hidden>
+        <div class="series-photos">
+          <img src="portfolio-assets/0d4c81c3fb9c45d726e30796.jpg" alt="Vogue edit, photograph 2" loading="lazy" decoding="async">
+          <img src="portfolio-assets/30d75439ee604af42685a9df.jpg" alt="Vogue edit, photograph 3" loading="lazy" decoding="async">
+          <img src="portfolio-assets/c5e71bffd5577647b73a86a8.jpg" alt="Vogue edit, photograph 4" loading="lazy" decoding="async">
+          <img src="portfolio-assets/90c8730981c3dcf3c7ec35da.jpg" alt="Vogue edit, photograph 5" loading="lazy" decoding="async">
+        </div>
+      </section>
+      <article class="tile" id="collection-6" tabindex="-1">
+        <button class="tile-cover" type="button" aria-label="View series: Market" aria-expanded="false" aria-controls="series-collection-6"><img src="portfolio-assets/31708bde825875a63aac6583.jpg" alt="Market" loading="lazy" decoding="async"></button>
+        <h2 class="tile-name">Market</h2>
+      </article>
+      <section class="series-panel" id="series-collection-6" aria-label="Market" hidden>
+        <div class="series-photos">
+          <img src="portfolio-assets/58e6e0086188d825fc4b491b.jpg" alt="Market, photograph 2" loading="lazy" decoding="async">
+          <img src="portfolio-assets/a56ad716a84d04d0b8764290.jpg" alt="Market, photograph 3" loading="lazy" decoding="async">
+          <img src="portfolio-assets/419b73c2c16743937f7df0e3.jpg" alt="Market, photograph 4" loading="lazy" decoding="async">
+          <img src="portfolio-assets/b4a2dfb8b80d5e4db72b7181.jpg" alt="Market, photograph 5" loading="lazy" decoding="async">
+          <img src="portfolio-assets/0c1a98d9d60e8e6c6ad4691f.jpg" alt="Market, photograph 6" loading="lazy" decoding="async">
+          <img src="portfolio-assets/d8d58f220f4ed81f166f5141.jpg" alt="Market, photograph 7" loading="lazy" decoding="async">
+          <img src="portfolio-assets/615c74ceae5a5c721c883254.jpg" alt="Market, photograph 8" loading="lazy" decoding="async">
+          <img src="portfolio-assets/7f39c43f025f5d1c4f010fd9.jpg" alt="Market, photograph 9" loading="lazy" decoding="async">
+          <img src="portfolio-assets/ca150d3c7ea45200fe55bde4.jpg" alt="Market, photograph 10" loading="lazy" decoding="async">
+          <img src="portfolio-assets/e3fb0bf16acf211f00565e9a.jpg" alt="Market, photograph 11" loading="lazy" decoding="async">
+          <img src="portfolio-assets/b97c343cc5046724a4fdabed.jpg" alt="Market, photograph 12" loading="lazy" decoding="async">
+          <img src="portfolio-assets/a87fc13329af4a116ca3a541.jpg" alt="Market, photograph 13" loading="lazy" decoding="async">
+          <img src="portfolio-assets/e5217072f13f62bb306d1254.jpg" alt="Market, photograph 14" loading="lazy" decoding="async">
+          <img src="portfolio-assets/ce037d6d8bc604c065deea2f.jpg" alt="Market, photograph 15" loading="lazy" decoding="async">
+          <img src="portfolio-assets/439d400f8b77dbe7823af577.jpg" alt="Market, photograph 16" loading="lazy" decoding="async">
+          <img src="portfolio-assets/31396242e327d79866f468ce.jpg" alt="Market, photograph 17" loading="lazy" decoding="async">
+          <img src="portfolio-assets/42407a373296daecd8d77626.jpg" alt="Market, photograph 18" loading="lazy" decoding="async">
+          <img src="portfolio-assets/3c744983a31af1024ef4e1d5.jpg" alt="Market, photograph 19" loading="lazy" decoding="async">
+          <img src="portfolio-assets/4932fd75a2335e669fb7dba7.jpg" alt="Market, photograph 20" loading="lazy" decoding="async">
+        </div>
+      </section>
+      <article class="tile" id="collection-7" tabindex="-1">
+        <button class="tile-cover" type="button" aria-label="View series: Polaroids" aria-expanded="false" aria-controls="series-collection-7"><img src="portfolio-assets/e294e458ba3189396424fb14.jpg" alt="Polaroids" loading="lazy" decoding="async"></button>
+        <h2 class="tile-name">Polaroids</h2>
+      </article>
+      <section class="series-panel" id="series-collection-7" aria-label="Polaroids" hidden>
+        <div class="series-photos">
+          <img src="portfolio-assets/d51e0d46d29ccee07ce145b1.jpg" alt="Polaroids, photograph 2" loading="lazy" decoding="async">
+        </div>
+      </section>
+    </section>
+  </main>
   <footer class="footer">
-    <p>© 2026 ThreePinFork — San Francisco</p>
-    <div class="footer-links">
-      <a href="https://instagram.com/threepinfork" target="_blank" rel="noopener">Instagram</a>
-      <a href="about.html">About</a>
-      <a href="contact.html">Contact</a>
-    </div>
-    <a href="#top">Back to Top  ↑</a>
+    <span>© ThreePinFork</span>
+    <a href="https://www.instagram.com/threepinfork/">Instagram</a>
   </footer>
-
-  <script src="script.js"></script>
-  <script src="model-slideshow.js"></script>
 </body>
 </html>
